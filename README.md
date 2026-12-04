@@ -1029,7 +1029,7 @@
 - [Shopify/torch-grammar](https://github.com/Shopify/torch-grammar)
 - [Shougo/deoplete.nvim](https://github.com/Shougo/deoplete.nvim) – :stars: Dark powered asynchronous completion framework for neovim/Vim8
 - [Shougo/deoppet.nvim](https://github.com/Shougo/deoppet.nvim) – The dark powered snippet plugin for neovim
-- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) – AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.
+- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) – AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
 - [SkyworkAI/SkyReels-V2](https://github.com/SkyworkAI/SkyReels-V2) – SkyReels-V2: Infinite-length Film Generative model
 - [SociallyIneptWeeb/AICoverGen](https://github.com/SociallyIneptWeeb/AICoverGen) – A WebUI to create song covers with any RVC v2 trained AI voice from YouTube videos or audio files.
 - [SomeOddCodeGuy/WilmerAI](https://github.com/SomeOddCodeGuy/WilmerAI) – WilmerAI is one of the oldest LLM semantic routers. It uses multi-layer prompt routing and complex workflows to allow you to not only create practical chatbots, but to extend any kind of application that connects to an LLM via REST API. Wilmer sits between your app and your many LLM APIs, so that you can manipulate prompts as needed.
@@ -1518,7 +1518,7 @@
 - [turtlesoupy/this-word-does-not-exist](https://github.com/turtlesoupy/this-word-does-not-exist) – This Word Does Not Exist
 - [tyxsspa/AnyText](https://github.com/tyxsspa/AnyText) – Official implementation code of the paper <AnyText: Multilingual Visual Text Generation And Editing>
 - [ultrafunkamsterdam/nodriver](https://github.com/ultrafunkamsterdam/nodriver) – Successor of Undetected-Chromedriver. Providing a blazing fast framework for web automation, webscraping, bots and any other creative ideas which are normally hindered by annoying anti bot systems like Captcha / CloudFlare / Imperva / hCaptcha 
-- [unslothai/unsloth](https://github.com/unslothai/unsloth) – Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+- [unslothai/unsloth](https://github.com/unslothai/unsloth) – Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 - [vaexio/vaex](https://github.com/vaexio/vaex) – Out-of-Core hybrid Apache Arrow/NumPy DataFrame for Python, ML, visualization and exploration of big tabular data at a billion rows per second 🚀
 - [valine/NeuralFlow](https://github.com/valine/NeuralFlow) – Visualize the intermediate output of Mistral 7B
 - [vanderschaarlab/LLAMBO](https://github.com/vanderschaarlab/LLAMBO) – Official Repository for LLAMBO "Large Language Models to Enhance Bayesian Optimization"
@@ -1526,7 +1526,7 @@
 - [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas) – Supercharge Your LLM Application Evaluations 🚀
 - [villmow/clean_docstrings](https://github.com/villmow/clean_docstrings) – Offers cleaning of docstrings of most programming languages (e.g. documentations of methods or classes).
 - [vince-lam/awesome-local-llms](https://github.com/vince-lam/awesome-local-llms) – Compare compatible open-source local LLM projects by their metrics to assess popularity and activeness.
-- [vithurshanselvarajah/ha-glinet-router](https://github.com/vithurshanselvarajah/ha-glinet-router) – HomeAssistant integration for cellular GL-INet Routers based on V4 firmware
+- [vithurshanselvarajah/ha-glinet-router](https://github.com/vithurshanselvarajah/ha-glinet-router) – Unified Home Assistant integration for all GL.iNet V4 routers (cellular & standard)
 - [vladmandic/sdnext](https://github.com/vladmandic/sdnext) – SD.Next: All-in-one WebUI for AI generative image and video creation, captioning and processing
 - [vllm-project/production-stack](https://github.com/vllm-project/production-stack) – vLLM’s reference system for K8S-native cluster-wide deployment with community-driven performance optimization
 - [vllm-project/vllm-metal](https://github.com/vllm-project/vllm-metal) – Community maintained hardware plugin for vLLM on Apple Silicon
