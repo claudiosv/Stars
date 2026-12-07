@@ -499,7 +499,7 @@
 - [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator) – OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)
 - [RosettaDrone/rosettadrone](https://github.com/RosettaDrone/rosettadrone) – MAVlink and H.264 Video for DJI drones
 - [SLP-team/SLP-Core](https://github.com/SLP-team/SLP-Core) – Your library for dynamic language modeling
-- [TcMenu/tcMenu](https://github.com/TcMenu/tcMenu) – Menu library for Arduino, STM32Cube, ESP32-IDF, PicoSDK, mbed6 with designer UI and IoT capabilities.
+- [TcMenu/tcMenu](https://github.com/TcMenu/tcMenu) – Menu library for Arduino, STM32Cube, ESP32-IDF, PicoSDK, Zephyr, mbed6 with designer UI and IoT capabilities.
 - [jlarriba/astounding](https://github.com/jlarriba/astounding) – A multiplatform GUI for the reMarkable tablet
 - [smartshark/readabilitySHARK](https://github.com/smartshark/readabilitySHARK) – Plugin for SmartSHARK that collects readability evaluations.
 - [superblaubeere27/masxinlingvonta](https://github.com/superblaubeere27/masxinlingvonta) – Compiles Java ByteCode to LLVM IR (for obfuscation purposes)
@@ -1418,7 +1418,7 @@
 - [piccolomo/plotext](https://github.com/piccolomo/plotext) – plotting on terminal
 - [pioarduino/platform-espressif32](https://github.com/pioarduino/platform-espressif32) – Espressif 32: pioarduino community platform compatible with PlatformIO
 - [plasma-umass/bigO](https://github.com/plasma-umass/bigO) – Measures empirical computational complexity (in both time and space) of functions
-- [posit-dev/great-docs](https://github.com/posit-dev/great-docs) – Documentation sites for Python packages: start simple, go deep
+- [posit-dev/great-docs](https://github.com/posit-dev/great-docs) – Create a beautiful and comprehensive Python project website with Great Docs
 - [posit-dev/great-tables](https://github.com/posit-dev/great-tables) – Make awesome display tables using Python
 - [potamides/DeTikZify](https://github.com/potamides/DeTikZify) – Synthesizing Graphics Programs for Scientific Figures and Sketches with TikZ.
 - [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) – Curated list of project-based tutorials
@@ -1639,7 +1639,7 @@
 - [p1rallels/codemapper](https://github.com/p1rallels/codemapper) – code intelligence on your CLI for AI agents. tell your agent to run `cm --help` and let it rip
 - [patonw/leaves](https://github.com/patonw/leaves) – A text-mode disk usage visualization utility
 - [pau-mensa/xtr-warp-rs](https://github.com/pau-mensa/xtr-warp-rs) – High performance implementation of the WARP (SIGIR'25) retrieval engine.
-- [peetzweg/opendisplay](https://github.com/peetzweg/opendisplay) – Use an iPhone, iPad, or spare Mac as a true second display for your Mac without restrictions.
+- [peetzweg/opendisplay](https://github.com/peetzweg/opendisplay) – Turn any screen into a second monitor: use an iPhone, iPad, Android device or spare laptop as a true extended display for your Mac or Linux computer.
 - [perspective-dev/perspective](https://github.com/perspective-dev/perspective) – A data visualization and analytics component, especially well-suited for large and/or streaming datasets.
 - [pixtuoid/pixtuoid](https://github.com/pixtuoid/pixtuoid) – A cozy pixel office where your AI coding agents come to life.
 - [pkolaczk/fclones](https://github.com/pkolaczk/fclones) – Efficient Duplicate File Finder
@@ -1831,7 +1831,7 @@
 - [feedox/husher](https://github.com/feedox/husher) – 🤫 husher - Encode text to be hidden from human eyes but visible to LLMs
 - [fkguo/zotero-inspire](https://github.com/fkguo/zotero-inspire) – Zotero plugin with a Zotero-tailored arXiv browser and deep integration of INSPIRE-HEP
 - [folay-git/mcp-dock](https://github.com/folay-git/mcp-dock) – MCP Server & Config Manager for 14 AI Clients — Cursor, VS Code, Claude Code, Gemini CLI, Codex CLI, Windsurf, Zed, TRAE, Kiro, JetBrains & more. Browse 50,000+ servers and 10,000+ skills.
-- [fosrl/pangolin](https://github.com/fosrl/pangolin) – Modern networking and security platform providing secure access and connectivity to apps, infrastructure, and AI workloads. Connect and protect your users.
+- [fosrl/pangolin](https://github.com/fosrl/pangolin) – Open-source reverse proxy and VPN replacement built on WireGuard®. Give users access to private apps, servers, and AI models from anywhere, by role, without opening ports.
 - [getpaseo/paseo](https://github.com/getpaseo/paseo) – Orchestrate multiple coding agents from desktop and mobile
 - [github-young/zotero-better-authors](https://github.com/github-young/zotero-better-authors) – Customize the displayed authors list
 - [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) – An open-source AI agent that brings the power of Gemini directly into your terminal.
