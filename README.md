@@ -417,7 +417,7 @@
 - [chopikus/rm-exporter](https://github.com/chopikus/rm-exporter) – Export large notes & folders from reMarkable
 - [ddvk/rmapi](https://github.com/ddvk/rmapi) – Go app that allows you to access your reMarkable tablet files through the Cloud API
 - [drogers0/gh-image](https://github.com/drogers0/gh-image) – A gh CLI extension that uploads attachments to GitHub from the command line
-- [dundee/gdu](https://github.com/dundee/gdu) – Fast disk usage analyzer with console interface written in Go
+- [dundee/gdu](https://github.com/dundee/gdu) – Fast disk usage analyzer with console and web interface written in Go
 - [fargusplumdoodle/dump_dir](https://github.com/fargusplumdoodle/dump_dir) – Copy a bunch of files into your clipboard to provide context for LLMs
 - [getgaal/gaal](https://github.com/getgaal/gaal) – A single CLI to keep your local repositories, AI agent skills, and MCP server configurations in sync.
 - [gilbertchen/duplicacy](https://github.com/gilbertchen/duplicacy) – A new generation cloud backup tool 
