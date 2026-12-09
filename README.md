@@ -828,6 +828,7 @@
 - [onceupon/Bash-Oneliner](https://github.com/onceupon/Bash-Oneliner) – A collection of handy Bash One-Liners and terminal tricks for data processing and Linux system maintenance.
 - [qdm12/gluetun-wiki](https://github.com/qdm12/gluetun-wiki) – Home to the Markdown Wiki page for Gluetun
 - [reHackable/awesome-reMarkable](https://github.com/reHackable/awesome-reMarkable) – A curated list of projects related to the reMarkable tablet
+- [reMarkable/linux-imx-rm](https://github.com/reMarkable/linux-imx-rm) – Linux kernel for reMarkable Paper Pro
 - [ritchieng/the-incredible-pytorch](https://github.com/ritchieng/the-incredible-pytorch) – The Incredible PyTorch: a curated list of tutorials, papers, projects, communities and more relating to PyTorch. 
 - [rmcelreath/statrethinking_winter2019](https://github.com/rmcelreath/statrethinking_winter2019) – Statistical Rethinking course at MPI-EVA from Dec 2018 through Feb 2019
 - [rothgar/awesome-tuis](https://github.com/rothgar/awesome-tuis) – List of projects that provide terminal user interfaces
@@ -1009,6 +1010,7 @@
 - [Preemo-Inc/text-generation-inference](https://github.com/Preemo-Inc/text-generation-inference)
 - [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect) – Prefect is a workflow orchestration framework for building resilient data pipelines in Python.
 - [Pringled/pyversity](https://github.com/Pringled/pyversity) – Fast Diversification for Search & Retrieval
+- [PrismML-Eng/Bonsai-demo](https://github.com/PrismML-Eng/Bonsai-demo) – Bonsai Demo
 - [PsyChip/machina](https://github.com/PsyChip/machina) – OpenCV+YOLO+LLAVA powered video surveillance system
 - [PyCQA/docformatter](https://github.com/PyCQA/docformatter) – Formats docstrings to follow PEP 257
 - [PyRef/PyRef](https://github.com/PyRef/PyRef)
@@ -1676,7 +1678,6 @@
 - [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) – Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.
 - [Penguin-Guru/remarkable-api](https://github.com/Penguin-Guru/remarkable-api) – A simple Bash script to interact with Remarkable devices' local A.P.I. via C.L.I.
 - [Peter-Lavigne/fizzbuzz-without-human-review](https://github.com/Peter-Lavigne/fizzbuzz-without-human-review)
-- [PrismML-Eng/Bonsai-demo](https://github.com/PrismML-Eng/Bonsai-demo) – Bonsai Demo
 - [Schniz/dotfiles](https://github.com/Schniz/dotfiles) – my dotfiles
 - [ScottHelme/ubiquiti-https-scripts](https://github.com/ScottHelme/ubiquiti-https-scripts) – Scripts to deploy HTTPS certificates to Ubiquiti hardware.
 - [SixArm/zsh-config](https://github.com/SixArm/zsh-config) – zsh configuration
