@@ -584,7 +584,7 @@
 - [poloclub/transformer-explainer](https://github.com/poloclub/transformer-explainer) – Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization
 - [resume/resume.github.com](https://github.com/resume/resume.github.com) – Resumes generated using the GitHub informations
 - [sinedied/backslide](https://github.com/sinedied/backslide) – :sweat_drops: CLI tool for making HTML presentations with Remark.js using Markdown
-- [sohzm/cheating-daddy](https://github.com/sohzm/cheating-daddy) – a free and opensource app that lets you gain an unfair advantage
+- [sohzm/cheating-daddy](https://github.com/sohzm/cheating-daddy) – Free, open-source AI assistant for live interviews, meetings and calls. Real-time answers from your screen and audio, hidden from screen sharing. macOS and Windows.
 - [spdustin/ChatGPT-AutoExpert](https://github.com/spdustin/ChatGPT-AutoExpert) – 🚀🧠💬 Supercharged Custom Instructions for ChatGPT (non-coding) and ChatGPT Advanced Data Analysis (coding). 
 - [sshh12/spark-stack](https://github.com/sshh12/spark-stack) – Spark Stack is an tool for building web applications through an AI-powered chat interface. Create quick MVPs and prototypes using natural language prompts.
 - [terser/html-minifier-terser](https://github.com/terser/html-minifier-terser) – actively maintained fork of html-minifier - minify HTML, CSS and JS code using terser - supports ES6 code
