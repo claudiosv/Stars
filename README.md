@@ -542,6 +542,7 @@
 - [elfvingralf/macOSpilot-ai-assistant](https://github.com/elfvingralf/macOSpilot-ai-assistant) – Voice + Vision powered AI assistant that answers questions about any application, in context and in audio.
 - [eliahuhorwitz/Academic-project-page-template](https://github.com/eliahuhorwitz/Academic-project-page-template) – A project page template for academic papers. Demo at https://eliahuhorwitz.github.io/Academic-project-page-template/
 - [engineer-man/piston](https://github.com/engineer-man/piston) – A high performance general purpose code execution engine.
+- [eoncire/WLED-Mapper](https://github.com/eoncire/WLED-Mapper)
 - [eschnett/zotero-citationcounts](https://github.com/eschnett/zotero-citationcounts) – Zotero plugin for auto-fetching citation counts from various sources
 - [eth-sri/TFix](https://github.com/eth-sri/TFix)
 - [faressoft/terminalizer](https://github.com/faressoft/terminalizer) – 🦄 Record your terminal and generate animated gif images or share a web player
@@ -1426,7 +1427,6 @@
 - [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning) – Curated list of project-based tutorials
 - [prasadabhishek/photo-quality-analyzer](https://github.com/prasadabhishek/photo-quality-analyzer) – An Computer Vision-powered command-line tool to analyze the technical quality of digital photographs using OpenCV and YOLO, providing detailed metrics and an overall judgment.
 - [pratyushasharma/laser](https://github.com/pratyushasharma/laser) – The Truth Is In There: Improving Reasoning in Language Models with Layer-Selective Rank Reduction
-- [predibase/lorax](https://github.com/predibase/lorax) – Multi-LoRA inference server that scales to 1000s of fine-tuned LLMs
 - [prodmodel/prodmodel](https://github.com/prodmodel/prodmodel) – Build, test, deploy, iterate - Dev and prod tool for data science pipelines
 - [program-repair/defects4j-dissection](https://github.com/program-repair/defects4j-dissection) – Defects4J Dissection presents data to help researchers and practitioners to better understand the Defects4J bug dataset
 - [prompt-toolkit/ptpython](https://github.com/prompt-toolkit/ptpython) – A better Python REPL
@@ -1832,7 +1832,7 @@
 - [feedox/husher](https://github.com/feedox/husher) – 🤫 husher - Encode text to be hidden from human eyes but visible to LLMs
 - [fkguo/zotero-inspire](https://github.com/fkguo/zotero-inspire) – Zotero plugin with a Zotero-tailored arXiv browser and deep integration of INSPIRE-HEP
 - [folay-git/mcp-dock](https://github.com/folay-git/mcp-dock) – MCP Server & Config Manager for 14 AI Clients — Cursor, VS Code, Claude Code, Gemini CLI, Codex CLI, Windsurf, Zed, TRAE, Kiro, JetBrains & more. Browse 50,000+ servers and 10,000+ skills.
-- [fosrl/pangolin](https://github.com/fosrl/pangolin) – Open-source reverse proxy and VPN replacement built on WireGuard®. Give users access to private apps, servers, and AI models from anywhere, by role, without opening ports.
+- [fosrl/pangolin](https://github.com/fosrl/pangolin) – Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.
 - [getpaseo/paseo](https://github.com/getpaseo/paseo) – Orchestrate multiple coding agents from desktop and mobile
 - [github-young/zotero-better-authors](https://github.com/github-young/zotero-better-authors) – Customize the displayed authors list
 - [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) – An open-source AI agent that brings the power of Gemini directly into your terminal.
