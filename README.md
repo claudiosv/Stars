@@ -16,7 +16,6 @@
 - [D](#d)
 - [Dockerfile](#dockerfile)
 - [Emacs Lisp](#emacs-lisp)
-- [Fluent](#fluent)
 - [Go](#go)
 - [Go Template](#go-template)
 - [HCL](#hcl)
@@ -112,7 +111,7 @@
 - [clopez/dellfan](https://github.com/clopez/dellfan) – User space utility to control the fan speed on Dell Laptops
 - [d4rkmen/M5Apps](https://github.com/d4rkmen/M5Apps) – Multi-app installer for M5 CardPuter v1.0, v1.1 and ADV with a set of built-in tools
 - [d4rkmen/M5Gemini](https://github.com/d4rkmen/M5Gemini) – Conversational AI assistant for the ESP32-S3 powered M5 Cardputer mini PC
-- [daijro/camoufox](https://github.com/daijro/camoufox) – 🦊 Anti-detect browser
+- [daijro/camoucat](https://github.com/daijro/camoucat) – 🐱 Anti-detect browser based on Mozilla's Firefox
 - [deftio/fr_math](https://github.com/deftio/fr_math) – Fixed-point math library (integer / no FPU)  for embedded C.  Trig, log/exp, sqrt, 2D transforms, wave generators, ADSR and variable radix support.  ~4.5 KB 
 - [deftio/qf_math](https://github.com/deftio/qf_math) – Fast math library (float 32) for embedded systems.  fast sin/cos/tan/asin/acos/atan (rad, degree, bam support) also exp,log,ln,pow,pow10, wave-gen, adsr.  Same API as fixed point library deftio/fr_math
 - [earlephilhower/PicoLlama](https://github.com/earlephilhower/PicoLlama) – LLAMA2 for Arduino-Pico
@@ -395,12 +394,6 @@
 
 - [dalanicolai/zotero-find](https://github.com/dalanicolai/zotero-find) – Emacs package to lookup and open items from a Zotero database
 - [g6ai/dotfiles](https://github.com/g6ai/dotfiles) – My dotfiles for Bash/Zsh, Vim/Neovim, Doom Emacs, tmux, Git, terminal emulators, aria2, mpv, Nix and Homebrew
-
-<div id="fluent"></div>
-
-## Fluent
-
-- [qarmin/czkawka](https://github.com/qarmin/czkawka) – Multi functional app to find duplicates, empty folders, similar images etc.
 
 <div id="go"></div>
 
@@ -1595,6 +1588,7 @@
 - [afnanenayet/diffsitter](https://github.com/afnanenayet/diffsitter) – A tree-sitter based AST difftool to get meaningful semantic diffs
 - [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide) – A smarter cd command. Supports all major shells.
 - [alexpasmantier/snob](https://github.com/alexpasmantier/snob) – A picky test selector 🧐
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) – The open source coding agent.
 - [anordal/shellharden](https://github.com/anordal/shellharden) – The corrective bash syntax highlighter
 - [apache/opendal](https://github.com/apache/opendal) – Apache OpenDAL: One Layer, All Storage.
 - [artichoke/artichoke](https://github.com/artichoke/artichoke) – 💎 Artichoke is a Ruby made with Rust
@@ -1645,6 +1639,7 @@
 - [perspective-dev/perspective](https://github.com/perspective-dev/perspective) – A data visualization and analytics component, especially well-suited for large and/or streaming datasets.
 - [pixtuoid/pixtuoid](https://github.com/pixtuoid/pixtuoid) – A cozy pixel office where your AI coding agents come to life.
 - [pkolaczk/fclones](https://github.com/pkolaczk/fclones) – Efficient Duplicate File Finder
+- [qarmin/czkawka](https://github.com/qarmin/czkawka) – Multi functional app to find duplicates, empty folders, similar images etc.
 - [rcorre/qmkfmt](https://github.com/rcorre/qmkfmt) – A formatter for QMK keymaps.
 - [rellfy/u_u](https://github.com/rellfy/u_u) – Library for extracting the foreground of images into SVGs
 - [rossmacarthur/sheldon](https://github.com/rossmacarthur/sheldon) – :bowtie: Fast, configurable, shell plugin manager
@@ -1811,7 +1806,6 @@
 - [TaxyAI/browser-extension](https://github.com/TaxyAI/browser-extension) – Automate your browser with GPT-4
 - [UltimaHoarder/UltimaScraper](https://github.com/UltimaHoarder/UltimaScraper) – Datascraper that is currently adult focused (OnlyFans, etc)- Updated regularly
 - [ajnart/homarr](https://github.com/ajnart/homarr) – Customizable browser's home page to interact with your homeserver's Docker containers (e.g. Sonarr/Radarr)
-- [anomalyco/opencode](https://github.com/anomalyco/opencode) – The open source coding agent.
 - [awnist/slop-cop](https://github.com/awnist/slop-cop) – AI text slop detection, 100% in browser
 - [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) – ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
 - [chatboxai/chatbox](https://github.com/chatboxai/chatbox) – Powerful AI Client
