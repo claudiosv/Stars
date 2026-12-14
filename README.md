@@ -588,10 +588,10 @@
 - [tree-sitter/tree-sitter-python](https://github.com/tree-sitter/tree-sitter-python) – Python grammar for tree-sitter
 - [viatsko/awesome-vscode](https://github.com/viatsko/awesome-vscode) – 🎨 A curated list of delightful VS Code packages and resources.
 - [vvo/gifify](https://github.com/vvo/gifify) – 😻 Convert any video file to an optimized animated GIF.
-- [wangqian06/zotero-pdf-background](https://github.com/wangqian06/zotero-pdf-background) – a zotero plugin of changing pdf background color to care your eyes
 - [wileyyugioh/zotmoov](https://github.com/wileyyugioh/zotmoov) – Zotero plugin to automatically move attachments and link them
 - [wshanks/Zutilo](https://github.com/wshanks/Zutilo) – Zotero plugin providing some additional editing features
 - [wshanks/lyz](https://github.com/wshanks/lyz) – LyZ is a plugin for Zotero, which is intended to make working with LyX/Zotero more pleasant.
+- [xingyuan06/zotero-pdf-background](https://github.com/xingyuan06/zotero-pdf-background) – a zotero plugin of changing pdf background color to care your eyes
 
 <div id="jinja"></div>
 
@@ -1372,7 +1372,7 @@
 - [n0xa/AppleJuice](https://github.com/n0xa/AppleJuice) – Apple BLE proximity pairing message spoofing
 - [naiveHobo/InvoiceNet](https://github.com/naiveHobo/InvoiceNet) – Deep neural network to extract intelligent information from invoice documents.
 - [neilernst/cliffsDelta](https://github.com/neilernst/cliffsDelta)
-- [neul-labs/fast-litellm](https://github.com/neul-labs/fast-litellm) – High-performance Rust acceleration for LiteLLM - providing significant performance improvements for connection pooling, rate limiting, and memory-intensive workloads.
+- [neul-labs/fast-litellm](https://github.com/neul-labs/fast-litellm) – Rust acceleration for LiteLLM: lock-free connection pooling, rate limiting and token counting built with PyO3.
 - [neuml/paperai](https://github.com/neuml/paperai) – 📄 🤖 AI for medical and scientific papers
 - [neuml/txtai](https://github.com/neuml/txtai) – 💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows
 - [neuml/txtmarker](https://github.com/neuml/txtmarker) – 🖍️ Highlight text in documents
@@ -1506,7 +1506,7 @@
 - [tonybaloney/wily](https://github.com/tonybaloney/wily) – A Python application for tracking, reporting on timing and complexity in Python code
 - [tonyzhaozh/few-shot-learning](https://github.com/tonyzhaozh/few-shot-learning) – Few-shot Learning of GPT-3
 - [tqdm/tqdm](https://github.com/tqdm/tqdm) – :zap: A Fast, Extensible Progress Bar for Python and CLI
-- [transformerlab/transformerlab-app](https://github.com/transformerlab/transformerlab-app) – The open source research environment for AI researchers to seamlessly train, evaluate, and scale models from local hardware to GPU clusters.
+- [transformerlab/transformerlab-app](https://github.com/transformerlab/transformerlab-app) – [Archived, no longer maintained] The open source research environment for AI researchers to train, evaluate, and scale models from local hardware to GPU clusters.
 - [tunib-ai/parallelformers](https://github.com/tunib-ai/parallelformers) – Parallelformers: An Efficient Model Parallelization Toolkit for Deployment
 - [turboderp-org/exllamav2](https://github.com/turboderp-org/exllamav2) – A fast inference library for running LLMs locally on modern consumer-class GPUs
 - [turboderp/exllama](https://github.com/turboderp/exllama) – A more memory-efficient rewrite of the HF transformers implementation of Llama for use with quantized weights.
@@ -1751,7 +1751,7 @@
 - [apple/container](https://github.com/apple/container) – A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. 
 - [apple/containerization](https://github.com/apple/containerization) – Containerization is a Swift package for running Linux containers on macOS.
 - [b0ver/aurora](https://github.com/b0ver/aurora) – Native macOS ambient lighting for Skydimo-compatible LED strips — circadian, screen sync & music sync, from your menu bar
-- [ggml-org/Llama-macOS](https://github.com/ggml-org/Llama-macOS) – A cosy home for your LLMs.
+- [ggml-org/Llama-macOS](https://github.com/ggml-org/Llama-macOS) – A Mac menu bar app for running local models with llama.cpp.
 - [gluonfield/enchanted](https://github.com/gluonfield/enchanted) – Enchanted is iOS and macOS app for chatting with private self hosted language models such as Llama2, Mistral or Vicuna using Ollama.
 - [imothee/tmpdisk](https://github.com/imothee/tmpdisk) – Ram Disk Management App for OSX
 - [imxieyi/waifu2x-mac](https://github.com/imxieyi/waifu2x-mac) – Waifu2x-ios port to macOS, still in Core ML and Metal
