@@ -940,8 +940,8 @@
 - [HarvsG/gli4py](https://github.com/HarvsG/gli4py) – A python wrapper for the GL-inet firmware version 4 API
 - [HarvsG/ha-glinet4-integration](https://github.com/HarvsG/ha-glinet4-integration) – Home Assistant custom component for GL.iNet routers running 4.X firmware.
 - [HugoBlox/academic-file-converter](https://github.com/HugoBlox/academic-file-converter) – 📚 Import Bibtex publications and Jupyter Notebook blog posts into your Markdown website or book. 将Bibtex转换为Markdown网站
+- [IBM-Labs/transformers-struct-guidance](https://github.com/IBM-Labs/transformers-struct-guidance) – Code for the ACL 2021 paper "Structural Guidance for Transformer Language Models"
 - [IBM/prompt-declaration-language](https://github.com/IBM/prompt-declaration-language) – Prompt Declaration Language (PDL) is a declarative prompt programming language.
-- [IBM/transformers-struct-guidance](https://github.com/IBM/transformers-struct-guidance) – Code for the ACL 2021 paper "Structural Guidance for Transformer Language Models"
 - [IINemo/lm-polygraph](https://github.com/IINemo/lm-polygraph)
 - [ILikeAI/AlwaysReddy](https://github.com/ILikeAI/AlwaysReddy) – AlwaysReddy is a LLM voice assistant that is always just a hotkey away.
 - [IST-DASLab/sparsegpt](https://github.com/IST-DASLab/sparsegpt) – Code for the ICML 2023 paper "SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot".
@@ -1513,7 +1513,7 @@
 - [turtlesoupy/this-word-does-not-exist](https://github.com/turtlesoupy/this-word-does-not-exist) – This Word Does Not Exist
 - [tyxsspa/AnyText](https://github.com/tyxsspa/AnyText) – Official implementation code of the paper <AnyText: Multilingual Visual Text Generation And Editing>
 - [ultrafunkamsterdam/nodriver](https://github.com/ultrafunkamsterdam/nodriver) – Successor of Undetected-Chromedriver. Providing a blazing fast framework for web automation, webscraping, bots and any other creative ideas which are normally hindered by annoying anti bot systems like Captcha / CloudFlare / Imperva / hCaptcha 
-- [unslothai/unsloth](https://github.com/unslothai/unsloth) – Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+- [unslothai/unsloth](https://github.com/unslothai/unsloth) – Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 - [vaexio/vaex](https://github.com/vaexio/vaex) – Out-of-Core hybrid Apache Arrow/NumPy DataFrame for Python, ML, visualization and exploration of big tabular data at a billion rows per second 🚀
 - [valine/NeuralFlow](https://github.com/valine/NeuralFlow) – Visualize the intermediate output of Mistral 7B
 - [vanderschaarlab/LLAMBO](https://github.com/vanderschaarlab/LLAMBO) – Official Repository for LLAMBO "Large Language Models to Enhance Bayesian Optimization"
@@ -1630,7 +1630,7 @@
 - [marcelroed/gigatoken](https://github.com/marcelroed/gigatoken) – Language model tokenization at GB/s
 - [ml-rust/splintr](https://github.com/ml-rust/splintr) – A high-performance tokenizer (BPE, WordPiece, SentencePiece) built with Rust with Python bindings, focused on speed, safety, and resource optimization.
 - [nachoparker/dutree](https://github.com/nachoparker/dutree) – a tool to analyze file system usage written in Rust
-- [openai/codex](https://github.com/openai/codex) – Lightweight coding agent that runs in your terminal
+- [openai/codex](https://github.com/openai/codex) – Coding agent that runs in your terminal
 - [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) – A coding agent for open models like Kimi K3.1 and GLM 5.3
 - [p1rallels/codemapper](https://github.com/p1rallels/codemapper) – code intelligence on your CLI for AI agents. tell your agent to run `cm --help` and let it rip
 - [patonw/leaves](https://github.com/patonw/leaves) – A text-mode disk usage visualization utility
