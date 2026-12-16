@@ -1513,7 +1513,7 @@
 - [turtlesoupy/this-word-does-not-exist](https://github.com/turtlesoupy/this-word-does-not-exist) – This Word Does Not Exist
 - [tyxsspa/AnyText](https://github.com/tyxsspa/AnyText) – Official implementation code of the paper <AnyText: Multilingual Visual Text Generation And Editing>
 - [ultrafunkamsterdam/nodriver](https://github.com/ultrafunkamsterdam/nodriver) – Successor of Undetected-Chromedriver. Providing a blazing fast framework for web automation, webscraping, bots and any other creative ideas which are normally hindered by annoying anti bot systems like Captcha / CloudFlare / Imperva / hCaptcha 
-- [unslothai/unsloth](https://github.com/unslothai/unsloth) – Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+- [unslothai/unsloth](https://github.com/unslothai/unsloth) – Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 - [vaexio/vaex](https://github.com/vaexio/vaex) – Out-of-Core hybrid Apache Arrow/NumPy DataFrame for Python, ML, visualization and exploration of big tabular data at a billion rows per second 🚀
 - [valine/NeuralFlow](https://github.com/valine/NeuralFlow) – Visualize the intermediate output of Mistral 7B
 - [vanderschaarlab/LLAMBO](https://github.com/vanderschaarlab/LLAMBO) – Official Repository for LLAMBO "Large Language Models to Enhance Bayesian Optimization"
@@ -1812,8 +1812,8 @@
 - [chris-mosley/AmazonBrandFilter](https://github.com/chris-mosley/AmazonBrandFilter) – Filters Amazon search results to only be "known" brands.
 - [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) – Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
 - [conventional-changelog/conventional-changelog](https://github.com/conventional-changelog/conventional-changelog) – Generate changelogs and release notes from a project's commit messages and metadata.
-- [custom-cards/button-card](https://github.com/custom-cards/button-card) – ❇️ Lovelace button-card for home assistant
-- [custom-cards/decluttering-card](https://github.com/custom-cards/decluttering-card) – 🧹 Declutter your lovelace configuration with the help of this card
+- [custom-cards/button-card](https://github.com/custom-cards/button-card) – ❇️ Button card for your entities with a lot of configuration options
+- [custom-cards/decluttering-card](https://github.com/custom-cards/decluttering-card) – 🧹 Declutter your configuration with the help of this card
 - [daeh/zotero-markdb-connect](https://github.com/daeh/zotero-markdb-connect) – Zotero plugin that links your Markdown database to Zotero. Jump directly from Zotero Items to connected Markdown files. Automatically tags Zotero Items so you can easily see which papers you've made notes for.
 - [danvk/localturk](https://github.com/danvk/localturk) – Mechanical Turk on your own machine.
 - [denho/faved](https://github.com/denho/faved) – Free open-source bookmark manager with customisable nested tags. Super fast and lightweight. All data is stored locally.
