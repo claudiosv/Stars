@@ -400,7 +400,6 @@
 ## Go
 
 - [Agent-Field/pr-af](https://github.com/Agent-Field/pr-af) – #1 open-source code reviewer on Code-Review-Bench
-- [Cyclenerd/bookmarks-manager](https://github.com/Cyclenerd/bookmarks-manager) – 🔖 A lightweight, self-hosted bookmarking solution designed for speed and simplicity.
 - [InftyAI/llmaz](https://github.com/InftyAI/llmaz) – ☸️ Easy, advanced inference platform for large language models on Kubernetes. 🌟 Star to support our work!
 - [adnanh/webhook](https://github.com/adnanh/webhook) – webhook is a lightweight incoming webhook server to run shell commands
 - [akeil/rmtool](https://github.com/akeil/rmtool) – Tool for interacting with the reMarkable lines format and API
@@ -578,7 +577,7 @@
 - [poloclub/transformer-explainer](https://github.com/poloclub/transformer-explainer) – Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization
 - [resume/resume.github.com](https://github.com/resume/resume.github.com) – Resumes generated using the GitHub informations
 - [sinedied/backslide](https://github.com/sinedied/backslide) – :sweat_drops: CLI tool for making HTML presentations with Remark.js using Markdown
-- [sohzm/cheating-daddy](https://github.com/sohzm/cheating-daddy) – Free, open-source AI assistant for live interviews, meetings and calls. Real-time answers from your screen and audio, hidden from screen sharing. macOS and Windows.
+- [sohzm/cheating-daddy](https://github.com/sohzm/cheating-daddy) – Cheating Daddy: free, open-source alternative to Cluely, Final Round AI, Interview Coder, Parakeet AI and LockedIn AI. Real-time AI answers for live interviews, meetings and calls. Hidden from screen sharing. Runs locally or with your own key. macOS and Windows.
 - [spdustin/ChatGPT-AutoExpert](https://github.com/spdustin/ChatGPT-AutoExpert) – 🚀🧠💬 Supercharged Custom Instructions for ChatGPT (non-coding) and ChatGPT Advanced Data Analysis (coding). 
 - [sshh12/spark-stack](https://github.com/sshh12/spark-stack) – Spark Stack is an tool for building web applications through an AI-powered chat interface. Create quick MVPs and prototypes using natural language prompts.
 - [terser/html-minifier-terser](https://github.com/terser/html-minifier-terser) – actively maintained fork of html-minifier - minify HTML, CSS and JS code using terser - supports ES6 code
@@ -1603,7 +1602,7 @@
 - [codefionn/llmleaf](https://github.com/codefionn/llmleaf) – A fast llm proxy
 - [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) – Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
 - [crusoecloud/fastokens](https://github.com/crusoecloud/fastokens) – Fast Tokens
-- [dandavison/delta](https://github.com/dandavison/delta) – A syntax-highlighting interface for git, diff, blame, and grep/ripgrep
+- [dandavison/delta](https://github.com/dandavison/delta) – An interface for git, diff, blame, grep/ripgrep, and local code review
 - [danshick/relineate](https://github.com/danshick/relineate) – An SVG renderer for reMarkable .rm v5 files
 - [dezoomify/dezoomify-rs](https://github.com/dezoomify/dezoomify-rs) – Zoomable image downloader for Google Arts & Culture, Zoomify, IIIF, and others
 - [dmtrKovalenko/fff](https://github.com/dmtrKovalenko/fff) – The fastest and the most accurate file search SDK for AI agents, Neovim, Rust, C,  Python, Bun and NodeJS
