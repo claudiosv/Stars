@@ -600,7 +600,6 @@
 - [browniebroke/pypackage-template](https://github.com/browniebroke/pypackage-template) – A project template for Python package with heavy use of Github actions
 - [lincc-frameworks/python-project-template](https://github.com/lincc-frameworks/python-project-template) – Python project best practices for scientific software
 - [pawamoy/copier-uv](https://github.com/pawamoy/copier-uv) – Copier template for Python projects managed by uv.
-- [ritwiktiwari/copier-astral](https://github.com/ritwiktiwari/copier-astral) – Fast Python project template with Astral's toolchain (uv, ruff, ty) + pytest, MkDocs, Typer, GitHub Actions, Docker 
 - [serious-scaffold/ss-python](https://github.com/serious-scaffold/ss-python) – A Python Project Template for Long-Term Maintainability
 - [superlinear-ai/substrate](https://github.com/superlinear-ai/substrate) – 🌱 Substrate is a modern Copier template for scaffolding Python packages and apps
 
@@ -966,7 +965,6 @@
 - [LMCache/LMCache](https://github.com/LMCache/LMCache) – LMCache: Supercharge Your LLM with the Fastest KV Cache Layer
 - [LaughingLogits/AP-MAE](https://github.com/LaughingLogits/AP-MAE)
 - [Leolty/repobench](https://github.com/Leolty/repobench) – ✨ RepoBench: Benchmarking Repository-Level Code Auto-Completion Systems - ICLR 2024
-- [LibrePhotos/librephotos](https://github.com/LibrePhotos/librephotos) – A self-hosted open source photo management service. 
 - [Lichang-Chen/InstructZero](https://github.com/Lichang-Chen/InstructZero) – Official Implementation of InstructZero; the first framework to optimize bad prompts of ChatGPT(API LLMs) and finally obtain good prompts!
 - [Lightning-AI/lit-llama](https://github.com/Lightning-AI/lit-llama) – Implementation of the LLaMA language model based on nanoGPT. Supports flash attention, Int8 and GPTQ 4bit quantization, LoRA and LLaMA-Adapter fine-tuning, pre-training. Apache 2.0-licensed.
 - [Lightning-AI/litgpt](https://github.com/Lightning-AI/litgpt) – 20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.
@@ -1445,6 +1443,7 @@
 - [revalo/tree-diffusion](https://github.com/revalo/tree-diffusion) – Diffusion on syntax trees for program synthesis
 - [ricklupton/rmc](https://github.com/ricklupton/rmc) – Convert to/from v6 .rm files from the reMarkable tablet
 - [ricklupton/rmscene](https://github.com/ricklupton/rmscene) – Read v6 .rm files from the reMarkable tablet
+- [ritwiktiwari/copier-astral](https://github.com/ritwiktiwari/copier-astral) – Fast Python project template with Astral's toolchain (uv, ruff, ty) + pytest, MkDocs, Typer, GitHub Actions, Docker 
 - [rmitchellscott/Ephemeris](https://github.com/rmitchellscott/Ephemeris) – A Python-based tool that generates clean, daily schedules using ICS calendar data. Designed with e-ink tablets like reMarkable or Kindle Scribe in mind.
 - [robcerda/monarch-mcp-server](https://github.com/robcerda/monarch-mcp-server) – MCP Server for use with Monarch Money
 - [rospogrigio/localtuya](https://github.com/rospogrigio/localtuya) – local handling for Tuya devices
@@ -1795,6 +1794,7 @@
 - [JohnCrickett/ai-writing-detector](https://github.com/JohnCrickett/ai-writing-detector) – AI Writing Detector
 - [KrystianJonca/lnai](https://github.com/KrystianJonca/lnai) – Unified AI configuration management CLI
 - [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) – The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.
+- [LibrePhotos/librephotos](https://github.com/LibrePhotos/librephotos) – A self-hosted open source photo management service. 
 - [MasuRii/pi-rtk-optimizer](https://github.com/MasuRii/pi-rtk-optimizer) – Pi extension that optimizes RTK command rewriting and tool output compaction for the coding agent.
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) – 🙌 OpenHands: AI-Driven Development
 - [Overbryd/dotfiles](https://github.com/Overbryd/dotfiles) – 0-100 macOS bootstrap and topical setup maintained with a simple Makefile
