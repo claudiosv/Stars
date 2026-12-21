@@ -466,10 +466,10 @@
 - [Artzainnn/ClaudeUsageBar](https://github.com/Artzainnn/ClaudeUsageBar) – Track your Claude.ai usage right from your Mac menu bar
 - [EGjoni/DRUGS](https://github.com/EGjoni/DRUGS) – Stop messing around with finicky sampling parameters and just use DRµGS!
 - [Igglybuff/awesome-piracy](https://github.com/Igglybuff/awesome-piracy) – A curated list of awesome warez and piracy links
-- [PurCL/ASE](https://github.com/PurCL/ASE) – A continuously updated collection of papers on agentic SE
 - [awslabs/fever](https://github.com/awslabs/fever) – FEVER (Fact Extraction and VERification) Annotation Platform and Baselines
 - [bobbyiliev/introduction-to-bash-scripting](https://github.com/bobbyiliev/introduction-to-bash-scripting) – Free Introduction to Bash Scripting eBook
 - [callummcdougall/sae_vis](https://github.com/callummcdougall/sae_vis) – Create feature-centric and prompt-centric visualizations for sparse autoencoders (like those from Anthropic's published research).
+- [chengpeng-wang/ASE](https://github.com/chengpeng-wang/ASE) – A continuously updated collection of papers on agentic SE
 - [harshaneel/humanize](https://github.com/harshaneel/humanize) – Best static AI text humanizer. Two research-grounded LLM-agnostic skills that make AI writing sound human and relatable. Nine levers, 50+ peer-reviewed sources, 2024-2026 detection literature.
 - [nicsure/RT880-WebSerial-Firmware-Flasher](https://github.com/nicsure/RT880-WebSerial-Firmware-Flasher) – Browser based binary flasher for the Radtel RT-880 HT.
 - [ossu/computer-science](https://github.com/ossu/computer-science) – 🎓 Path to a free self-taught education in Computer Science!
@@ -840,7 +840,7 @@
 - [veggiemonk/awesome-docker](https://github.com/veggiemonk/awesome-docker) – :whale: A curated list of Docker resources and projects
 - [viraptor/reverse-interview](https://github.com/viraptor/reverse-interview) – Questions to ask the company during your interview
 - [webpro/awesome-dotfiles](https://github.com/webpro/awesome-dotfiles) – A curated list of dotfiles resources.
-- [wiltodelta/homeassistant-govee-smart-heater-h7131](https://github.com/wiltodelta/homeassistant-govee-smart-heater-h7131) – Home Assistant setup guide for the Govee Smart Heater H7131 via the Govee Developer API and template integration
+- [wiltodelta/homeassistant-govee-smart-heater-h7131](https://github.com/wiltodelta/homeassistant-govee-smart-heater-h7131) – RECALL: Stop using the Govee H7131 and unplug it. See the U.S. CPSC recall for fire and burn hazards and refund instructions. Home Assistant configuration for historical reference only.
 - [yokoffing/filterlists](https://github.com/yokoffing/filterlists) – Collection of blocklists to fill in the gaps
 - [zhengzangw/awesome-huge-models](https://github.com/zhengzangw/awesome-huge-models) – A collection of AWESOME things about HUGE AI models.
 - [zioCristia/esp-touch-screen](https://github.com/zioCristia/esp-touch-screen) – EspHome code to have a UI with pagination in a esp32 based touchscreen
@@ -1029,7 +1029,7 @@
 - [Stewori/pytypes](https://github.com/Stewori/pytypes) – Typing-toolbox for Python 3 _and_ 2.7 w.r.t. PEP 484.
 - [TNTwise/REAL-Video-Enhancer](https://github.com/TNTwise/REAL-Video-Enhancer) – Interpolate, Upscale, Decompress, and Denoise videos easily on Linux/Windows/MacOS.
 - [Tanuki/tanuki.py](https://github.com/Tanuki/tanuki.py) – Prompt engineering for developers
-- [Technologicat/pyan](https://github.com/Technologicat/pyan) – The Python static call graph generator. pyan3 on PyPI. Official repo. Py3.10-3.14.
+- [Technologicat/pyan](https://github.com/Technologicat/pyan) – Static call graph generator for Python
 - [TheBlewish/Automated-AI-Web-Researcher-Ollama](https://github.com/TheBlewish/Automated-AI-Web-Researcher-Ollama) – A python program that turns an LLM, running on Ollama, into an automated researcher, which will with a single query determine focus areas to investigate, do websearches and scrape content from various relevant websites and do research for you all on its own! And more, not limited to but including saving the findings for you!
 - [ToTheMax/Snapchat-All-Memories-Downloader](https://github.com/ToTheMax/Snapchat-All-Memories-Downloader) – Script to download all your Snapchat memories
 - [Tsadoq/ErisForge](https://github.com/Tsadoq/ErisForge) – Dead Simple LLM Abliteration
@@ -1524,7 +1524,6 @@
 - [vllm-project/production-stack](https://github.com/vllm-project/production-stack) – vLLM’s reference system for K8S-native cluster-wide deployment with community-driven performance optimization
 - [vllm-project/vllm-metal](https://github.com/vllm-project/vllm-metal) – Community maintained hardware plugin for vLLM on Apple Silicon
 - [voicepaw/so-vits-svc-fork](https://github.com/voicepaw/so-vits-svc-fork) – so-vits-svc fork with realtime support, improved interface and more features.
-- [w-okada/voice-changer](https://github.com/w-okada/voice-changer) – リアルタイムボイスチェンジャー Realtime Voice Changer
 - [wangyanckxx/Single-Underwater-Image-Enhancement-and-Color-Restoration](https://github.com/wangyanckxx/Single-Underwater-Image-Enhancement-and-Color-Restoration) – Single Underwater Image Enhancement and Color Restoration, which is Python implementation for a comprehensive review paper "An Experimental-based Review of Image Enhancement and Image Restoration Methods for Underwater Imaging"
 - [widgetti/wanderlust](https://github.com/widgetti/wanderlust) – Wanderlust OpenAI example using Solara
 - [wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) – Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Python library, CLI, and agent skill for SynthID, C2PA, and other AI marks. By Victor Kuznetsov.
@@ -1656,6 +1655,7 @@
 - [tusKANNy/tachiom](https://github.com/tusKANNy/tachiom) – Official repository of TACHIOM.
 - [v0l/radio_tool](https://github.com/v0l/radio_tool) – Radio firmware tool
 - [vellum-dev/vellum-cli](https://github.com/vellum-dev/vellum-cli) – Wrapper and boostrap for Vellum reMarkable package manager.
+- [w-okada/voice-changer](https://github.com/w-okada/voice-changer) – リアルタイムボイスチェンジャー Realtime Voice Changer
 - [xberg-io/liter-llm](https://github.com/xberg-io/liter-llm) – One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.
 - [xberg-io/tree-sitter-language-pack](https://github.com/xberg-io/tree-sitter-language-pack) – Parse and understand source code in 300+ languages from every major language, with one dependency and no grammars to compile.
 - [xberg-io/xberg](https://github.com/xberg-io/xberg) – The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and code intelligence.
