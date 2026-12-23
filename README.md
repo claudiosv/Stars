@@ -1358,7 +1358,7 @@
 - [mlecauchois/micrograd-cuda](https://github.com/mlecauchois/micrograd-cuda)
 - [mmohades/Venmo](https://github.com/mmohades/Venmo) – Venmo API client for Python
 - [modal-labs/quillman](https://github.com/modal-labs/quillman) – A voice chat app 
-- [modelscope/ms-swift](https://github.com/modelscope/ms-swift) – Use PEFT or Full-parameter to CPT/SFT/DPO/GRPO 600+ LLMs (Qwen3.8, DeepSeek-V4, GLM-5.1, InternLM3, Llama4, ...) and 300+ MLLMs (Qwen3-VL, Qwen3-Omni, InternVL3.5, Ovis2.5, GLM5.3, Gemma4, Llava, Phi4, ...) (AAAI 2025).
+- [modelscope/ms-swift](https://github.com/modelscope/ms-swift) – ModelScope's open-source LLM training framework: fine-tune and post-train 1000+ LLMs, multimodal and MoE models with SFT, LoRA, RLHF, GRPO and agentic RL on Megatron, Transformers, vLLM or SGLang — from a single GPU to multi-node clusters.(AAAI 2025).
 - [mosaicml/composer](https://github.com/mosaicml/composer) – Supercharge Your Model Training
 - [mosaicml/llm-foundry](https://github.com/mosaicml/llm-foundry) – LLM training code for Databricks foundation models
 - [msclar/formatspread](https://github.com/msclar/formatspread) – Code accompanying "How I learned to start worrying about prompt formatting".
@@ -1598,7 +1598,7 @@
 - [bootandy/dust](https://github.com/bootandy/dust) – A more intuitive version of du in rust
 - [claudiomattera/esp32c3-embassy](https://github.com/claudiomattera/esp32c3-embassy) –  A Rust async firmware for ESP32-C3 for reading and displaying sensor values using Embassy
 - [codefionn/llmleaf](https://github.com/codefionn/llmleaf) – A fast llm proxy
-- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) – Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
+- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) – Open-source agent for terminal, web, and desktop. Contributions always welcome!
 - [crusoecloud/fastokens](https://github.com/crusoecloud/fastokens) – Fast Tokens
 - [dandavison/delta](https://github.com/dandavison/delta) – An interface for git, diff, blame, grep/ripgrep, and local code review
 - [danshick/relineate](https://github.com/danshick/relineate) – An SVG renderer for reMarkable .rm v5 files
