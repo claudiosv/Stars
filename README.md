@@ -863,7 +863,7 @@
 
 ## Processing
 
-- [okdalto/VisualizeMNIST](https://github.com/okdalto/VisualizeMNIST) – This project is real-time visualization of a network recognizing digits from user's input.
+- [okdalto/VisualizeMNIST](https://github.com/okdalto/VisualizeMNIST) – Draw a digit and watch a small neural network recognize it in real time, in 3D. Processing, with inference written from scratch.
 
 <div id="purescript"></div>
 
@@ -1260,6 +1260,7 @@
 - [idank/explainshell](https://github.com/idank/explainshell) – match command-line arguments to their help text
 - [idiap/fast-transformers](https://github.com/idiap/fast-transformers) – Pytorch library for fast transformer implementations
 - [im-not-tom/text-generation-webui-output-template-extension](https://github.com/im-not-tom/text-generation-webui-output-template-extension)
+- [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) – Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.
 - [iperov/DeepFaceLab](https://github.com/iperov/DeepFaceLab) – DeepFaceLab is the leading software for creating deepfakes.
 - [iperov/DeepFaceLive](https://github.com/iperov/DeepFaceLive) – Real-time face swap for PC streaming or video calls
 - [itayle/diverse-demonstrations](https://github.com/itayle/diverse-demonstrations) – Diverse Demonstrations Improve In-context Compositional Generalization
@@ -1831,7 +1832,6 @@
 - [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) – An open-source AI agent that brings the power of Gemini directly into your terminal.
 - [hafacc/repub](https://github.com/hafacc/repub) – reMarkable ePub generator
 - [homarr-labs/dashboard-icons](https://github.com/homarr-labs/dashboard-icons) – 3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw.
-- [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) – Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.
 - [jupyter/nbdime](https://github.com/jupyter/nbdime) – Tools for diffing and merging of Jupyter notebooks.
 - [kalkih/mini-media-player](https://github.com/kalkih/mini-media-player) – Minimalistic media card for Home Assistant Lovelace UI
 - [labmlai/inspectus](https://github.com/labmlai/inspectus) – LLM Analytics
