@@ -34,7 +34,7 @@
 - [Markdown](#markdown)
 - [Nix](#nix)
 - [OCaml](#ocaml)
-- [Objective-C++](#objective-c++)
+- [Objective-C](#objective-c)
 - [Others](#others)
 - [Perl](#perl)
 - [PowerShell](#powershell)
@@ -731,9 +731,9 @@
 
 - [meta/pyre-check](https://github.com/meta/pyre-check) – Performant type-checking for python.
 
-<div id="objective-c++"></div>
+<div id="objective-c"></div>
 
-## Objective-C++
+## Objective-C
 
 - [semvis123/Sonitus](https://github.com/semvis123/Sonitus) – Noise-control like native, but for non-Apple devices
 
@@ -857,7 +857,7 @@
 
 ## PowerShell
 
-- [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) – A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.
+- [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) – A lightweight, easy-to-use PowerShell script that helps you declutter and customize Windows 10 and 11. Remove preinstalled apps, disable telemetry, get rid of ads and suggestions, and much more.
 
 <div id="processing"></div>
 
