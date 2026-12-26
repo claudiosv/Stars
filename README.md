@@ -1588,7 +1588,7 @@
 - [alexpasmantier/snob](https://github.com/alexpasmantier/snob) – A picky test selector 🧐
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) – The open source coding agent.
 - [anordal/shellharden](https://github.com/anordal/shellharden) – The corrective bash syntax highlighter
-- [apache/opendal](https://github.com/apache/opendal) – Apache OpenDAL: One Layer, All Storage.
+- [apache/opendal](https://github.com/apache/opendal) – Apache OpenDAL: Read, write, and stream files on S3, GCS, R2, Azure Blob Storage, local disk, and more. One Layer, All Storage.
 - [artichoke/artichoke](https://github.com/artichoke/artichoke) – 💎 Artichoke is a Ruby made with Rust
 - [ast-grep/ast-grep](https://github.com/ast-grep/ast-grep) – ⚡A CLI tool for code structural search, lint and rewriting. Written in Rust
 - [astral-sh/ruff](https://github.com/astral-sh/ruff) – An extremely fast Python linter and code formatter, written in Rust.
@@ -1743,7 +1743,7 @@
 
 - [CoolAssPuppy/sync-bar](https://github.com/CoolAssPuppy/sync-bar) – macOS Menu Bar Sync Utility
 - [Geek-1001/arcmark](https://github.com/Geek-1001/arcmark) – macOS bookmark manager that attaches to any browser window as a sidebar
-- [GeiserX/VPN-Bypass](https://github.com/GeiserX/VPN-Bypass) – macOS menu-bar app for fine-grained VPN routing: bypass the VPN for chosen domains/services, force others through it, or (Custom mode) route each domain/subnet out a specific egress — direct, a specific VPN, an HTTP/SOCKS5 proxy, or a Tailscale peer. Includes a vpnb CLI.
+- [GeiserX/VPN-Bypass](https://github.com/GeiserX/VPN-Bypass) – Split tunneling for macOS: send chosen domains and apps around your VPN, or only them through it. Menu-bar app and CLI
 - [Neywa-Labs/nativ](https://github.com/Neywa-Labs/nativ) – Nativ is an open-source local AI app for Mac. It runs open AI models on Apple Silicon, and nothing leaves your Mac.
 - [SuperMarcus/waifu2x-video-mac](https://github.com/SuperMarcus/waifu2x-video-mac) – Super-resolution videos in macOS with Waifu2x.
 - [adntgv/claude-usage-systray](https://github.com/adntgv/claude-usage-systray) – macOS menu bar app showing real-time Claude.ai plan usage (session %, weekly %, Sonnet %)
