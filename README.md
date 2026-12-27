@@ -260,6 +260,7 @@
 - [geo-tp/Open-Wifi-Scanner](https://github.com/geo-tp/Open-Wifi-Scanner) – A tool to detect open networks, continuously scanning the environment to search for internet access and display reports on nearby Wi-Fi networks
 - [ggerganov/ggwave](https://github.com/ggerganov/ggwave) – Tiny data-over-sound library
 - [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) – Port of OpenAI's Whisper model in C/C++
+- [gizmo-boss/esphome-lvgl-dashboard](https://github.com/gizmo-boss/esphome-lvgl-dashboard)
 - [gm-vm/openfortivpn-webview](https://github.com/gm-vm/openfortivpn-webview)
 - [google-deepmind/code_contests](https://github.com/google-deepmind/code_contests)
 - [google/sentencepiece](https://github.com/google/sentencepiece) – Unsupervised text tokenizer for Neural Network-based text generation.
@@ -788,9 +789,9 @@
 - [ed-henrique/how-to-keychron-qmk](https://github.com/ed-henrique/how-to-keychron-qmk) – How to setup Q10 Max and K15 Pro as you please with QMK.
 - [egzumer/uvtools](https://github.com/egzumer/uvtools) – Web-based firmware patcher for various Quansheng radios
 - [elizastarr/Deep_Learning_Course](https://github.com/elizastarr/Deep_Learning_Course) – Machine Learning for Engineers course at TU/e (2IMM15)
+- [folay-git/mcp-dock](https://github.com/folay-git/mcp-dock) – MCP Server & Config Manager for 14 AI Clients — Cursor, VS Code, Claude Code, Gemini CLI, Codex CLI, Windsurf, Zed, TRAE, Kiro, JetBrains & more. Browse 50,000+ servers and 10,000+ skills.
 - [futurice/backend-best-practices](https://github.com/futurice/backend-best-practices) – An evolving description of general best practices for backend development.
 - [github/open-source-survey](https://github.com/github/open-source-survey) – The Open Source Survey
-- [gizmo-boss/esphome-lvgl-dashboard](https://github.com/gizmo-boss/esphome-lvgl-dashboard)
 - [goabstract/Marketing-for-Engineers](https://github.com/goabstract/Marketing-for-Engineers) – A curated collection of marketing articles & tools to grow your product. 
 - [google-research-datasets/eth_py150_open](https://github.com/google-research-datasets/eth_py150_open) – A redistributable subset of the ETH Py150 corpus [https://www.sri.inf.ethz.ch/py150], introduced in the ICML 2020 paper 'Learning and Evaluating Contextual Embedding of Source Code' [https://proceedings.icml.cc/static/paper_files/icml/2020/5401-Paper.pdf].
 - [google-research/tuning_playbook](https://github.com/google-research/tuning_playbook) – A playbook for systematically maximizing the performance of deep learning models.
@@ -997,6 +998,7 @@
 - [NougatCA/FineTuner](https://github.com/NougatCA/FineTuner)
 - [OK2MOP/MD1702-tools](https://github.com/OK2MOP/MD1702-tools) – Tools to work with firmware and SPI flash data of DM-1702 and DM-X radios
 - [OpenMined/PyDP](https://github.com/OpenMined/PyDP) – The Python Differential Privacy Library. Built on top of: https://github.com/google/differential-privacy
+- [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) – Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.
 - [PonyGE/PonyGE2](https://github.com/PonyGE/PonyGE2) – PonyGE2: grammatical evolution and variants in Python
 - [Preemo-Inc/text-generation-inference](https://github.com/Preemo-Inc/text-generation-inference)
 - [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect) – Prefect is a workflow orchestration framework for building resilient data pipelines in Python.
@@ -1669,7 +1671,6 @@
 
 - [DrCatHicks/learning-opportunities](https://github.com/DrCatHicks/learning-opportunities) – A Claude or Codex skill for deliberate skill development during AI-assisted coding
 - [MarioCatuogno/Clean-macOS](https://github.com/MarioCatuogno/Clean-macOS) – 💻 A script to set up a clean macOS environment.
-- [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) – Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.
 - [Penguin-Guru/remarkable-api](https://github.com/Penguin-Guru/remarkable-api) – A simple Bash script to interact with Remarkable devices' local A.P.I. via C.L.I.
 - [Peter-Lavigne/fizzbuzz-without-human-review](https://github.com/Peter-Lavigne/fizzbuzz-without-human-review)
 - [Schniz/dotfiles](https://github.com/Schniz/dotfiles) – my dotfiles
@@ -1825,7 +1826,6 @@
 - [enricoros/big-AGI](https://github.com/enricoros/big-AGI) – The AI workspace for experts. Switch across 800+ models mid-chat, tune 40+ parameters, Beam models side by side. BYO keys, self-hostable. Built on our native-protocol engine: reliable, hyper-configurable, and fast.
 - [feedox/husher](https://github.com/feedox/husher) – 🤫 husher - Encode text to be hidden from human eyes but visible to LLMs
 - [fkguo/zotero-inspire](https://github.com/fkguo/zotero-inspire) – Zotero plugin with a Zotero-tailored arXiv browser and deep integration of INSPIRE-HEP
-- [folay-git/mcp-dock](https://github.com/folay-git/mcp-dock) – MCP Server & Config Manager for 14 AI Clients — Cursor, VS Code, Claude Code, Gemini CLI, Codex CLI, Windsurf, Zed, TRAE, Kiro, JetBrains & more. Browse 50,000+ servers and 10,000+ skills.
 - [fosrl/pangolin](https://github.com/fosrl/pangolin) – Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.
 - [getpaseo/paseo](https://github.com/getpaseo/paseo) – Orchestrate multiple coding agents from desktop and mobile
 - [github-young/zotero-better-authors](https://github.com/github-young/zotero-better-authors) – Customize the displayed authors list
