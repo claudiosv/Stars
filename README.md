@@ -260,7 +260,7 @@
 - [geo-tp/Open-Wifi-Scanner](https://github.com/geo-tp/Open-Wifi-Scanner) – A tool to detect open networks, continuously scanning the environment to search for internet access and display reports on nearby Wi-Fi networks
 - [ggerganov/ggwave](https://github.com/ggerganov/ggwave) – Tiny data-over-sound library
 - [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) – Port of OpenAI's Whisper model in C/C++
-- [gizmo-boss/esphome-lvgl-dashboard](https://github.com/gizmo-boss/esphome-lvgl-dashboard)
+- [gizmo-boss/esphome-lvgl-dashboard](https://github.com/gizmo-boss/esphome-lvgl-dashboard) – Home Assistant touchscreen dashboard in ESPHome + LVGL for the Guition JC3248W535 (ESP32-S3, 3.5" AXS15231 display). Control lights, climate and energy from a fast wall or desk panel. Pure YAML, no cloud.
 - [gm-vm/openfortivpn-webview](https://github.com/gm-vm/openfortivpn-webview)
 - [google-deepmind/code_contests](https://github.com/google-deepmind/code_contests)
 - [google/sentencepiece](https://github.com/google/sentencepiece) – Unsupervised text tokenizer for Neural Network-based text generation.
@@ -1484,7 +1484,7 @@
 - [stanford-crfm/helm](https://github.com/stanford-crfm/helm) – Holistic Evaluation of Language Models (HELM) is an open source Python framework created by the Center for Research on Foundation Models (CRFM) at Stanford for holistic, reproducible and transparent evaluation of foundation models, including large language models (LLMs) and multimodal models.
 - [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) – DSPy: The framework for programming—not prompting—language models
 - [static-frame/static-frame](https://github.com/static-frame/static-frame) – Immutable and statically-typeable DataFrames with runtime type and data validation
-- [stephantul/skeletoken](https://github.com/stephantul/skeletoken) – Datamodels for hugging face tokenizers
+- [stephantul/skeletoken](https://github.com/stephantul/skeletoken) – Painless and consistent tokenizer editing for Hugging Face tokenizers
 - [stephantul/wordninja2](https://github.com/stephantul/wordninja2)
 - [structuredllm/syncode](https://github.com/structuredllm/syncode) – Efficient and general syntactical decoding for Large Language Models
 - [subutux/rmapy](https://github.com/subutux/rmapy) – A unofficial python module for interacting with the Remarkable Cloud
@@ -1659,8 +1659,8 @@
 - [v0l/radio_tool](https://github.com/v0l/radio_tool) – Radio firmware tool
 - [vellum-dev/vellum-cli](https://github.com/vellum-dev/vellum-cli) – Wrapper and boostrap for Vellum reMarkable package manager.
 - [w-okada/voice-changer](https://github.com/w-okada/voice-changer) – リアルタイムボイスチェンジャー Realtime Voice Changer
-- [xberg-io/liter-llm](https://github.com/xberg-io/liter-llm) – One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.
-- [xberg-io/tree-sitter-language-pack](https://github.com/xberg-io/tree-sitter-language-pack) – Parse and understand source code in 300+ languages from every major language, with one dependency and no grammars to compile.
+- [xberg-io/liter-llm](https://github.com/xberg-io/liter-llm) – One API for every LLM: 380+ providers through one client, with a Rust core and native bindings for every major language.
+- [xberg-io/tree-sitter-language-pack](https://github.com/xberg-io/tree-sitter-language-pack) – Parse and understand source code in 460+ languages from every major language, with one dependency and no grammars to compile.
 - [xberg-io/xberg](https://github.com/xberg-io/xberg) – The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and code intelligence.
 - [zdk/lowfat](https://github.com/zdk/lowfat) – lowfat - slim your command output. strips noise, saves tokens.
 - [zellij-org/zellij](https://github.com/zellij-org/zellij) – A terminal workspace with batteries included
