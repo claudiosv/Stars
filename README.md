@@ -506,6 +506,7 @@
 - [Clooos/Bubble-Card](https://github.com/Clooos/Bubble-Card) – Bubble Card is a minimalist and customizable card collection for Home Assistant, featuring modern pop-ups and an integrated Module Store with over 100 community-made modules.
 - [FrLars21/ZoteroCitationCountsManager](https://github.com/FrLars21/ZoteroCitationCountsManager) – Enhanced Citation Counts Manager for Zotero 7
 - [GargantuaX/gemini-watermark-remover](https://github.com/GargantuaX/gemini-watermark-remover) – A high-performance, 100% client-side tool for removing Gemini AI image & video watermarks. Built with pure JavaScript using mathematically precise Reverse Alpha Blending. / 基于 JavaScript 的纯浏览器端 Gemini AI 图像和视频无损去水印工具，使用数学精确的反向 Alpha 混合算法
+- [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) – AI-Trader: From Trading Agents to Financial Intelligence. Build autonomous trading agents. Explore collective intelligence. Verify financial reasoning.
 - [IliasHad/makerlapse-app](https://github.com/IliasHad/makerlapse-app) – Document Your Journery Into A Timelapse Video 
 - [JuliusBairaktaris/zotero-shortdoi](https://github.com/JuliusBairaktaris/zotero-shortdoi) – Zotero extension to retrieve and validate DOIs and shortDOIs
 - [LaserTron/FireTray](https://github.com/LaserTron/FireTray) – Mozilla icon tray. DISCONTINUED
@@ -519,7 +520,7 @@
 - [SciImage/zotero-attachment-scanner](https://github.com/SciImage/zotero-attachment-scanner) – Attachment scanner (for Zotero v.7.0+)
 - [ServiceStack/llms](https://github.com/ServiceStack/llms) – LLM Client, Server API and UI
 - [Syzygianinfern0/Chase-Activate-All-Offers](https://github.com/Syzygianinfern0/Chase-Activate-All-Offers) – Activate all Chase Offers
-- [TylerCoxDruin/live-context](https://github.com/TylerCoxDruin/live-context) – A context-aware "At a Glance" Home Screen widget for iOS, built with Scriptable
+- [TylerCoxDruin/live-context](https://github.com/TylerCoxDruin/live-context) – A free Scriptable widget for iPhone and iPad that shows what you need right now, on the Home Screen and Lock Screen
 - [UB-Mannheim/zotero-ocr](https://github.com/UB-Mannheim/zotero-ocr) – Zotero Plugin for OCR
 - [Yord/pxi](https://github.com/Yord/pxi) – 🧚 pxi (pixie) is a small, fast, and magical command-line data processor similar to jq, mlr, and awk.
 - [aaronraimist/DontFuckWithPaste](https://github.com/aaronraimist/DontFuckWithPaste) – Google Chrome and Firefox extension that prevents the blocking of pasting into input fields
@@ -934,7 +935,6 @@
 - [GammaTauAI/leetcode-hard-gym](https://github.com/GammaTauAI/leetcode-hard-gym) – A hard gym for programming
 - [Glaciohound/LM-Infinite](https://github.com/Glaciohound/LM-Infinite) – Implementation of NAACL 2024 Outstanding Paper "LM-Infinite: Simple On-the-Fly Length Generalization for Large Language Models"
 - [Gryphe/BlockMerge_Gradient](https://github.com/Gryphe/BlockMerge_Gradient) – Merge Transformers language models by use of gradient parameters.
-- [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) – "AI-Trader: 100% Fully-Automated Agent-Native Trading"  
 - [Haoming02/sd-webui-mosaic-outpaint](https://github.com/Haoming02/sd-webui-mosaic-outpaint) – An Extension for Automatic1111 Webui that trivializes outpainting
 - [HarvsG/gli4py](https://github.com/HarvsG/gli4py) – A python wrapper for the GL-inet firmware version 4 API
 - [HarvsG/ha-glinet4-integration](https://github.com/HarvsG/ha-glinet4-integration) – Home Assistant custom component for GL.iNet routers running 4.X firmware.
@@ -1043,7 +1043,6 @@
 - [WM-SEMERU/ACER](https://github.com/WM-SEMERU/ACER) – ACER is an AST-based Callgraph Generator Development Framework
 - [WSU-SEAL/CR-classification-ESEM23](https://github.com/WSU-SEAL/CR-classification-ESEM23) – Towards Automated Classification of Code Review Feedback to Support Analytics, ESEM 2023
 - [Wibias/hass-variables](https://github.com/Wibias/hass-variables) – Home Assistant variables component
-- [WisdomShell/codeshell](https://github.com/WisdomShell/codeshell) – A series of code large language models developed by PKU-KCL
 - [Wookai/paper-tips-and-tricks](https://github.com/Wookai/paper-tips-and-tricks) – Best practice and tips & tricks to write scientific papers in LaTeX, with figures generated in Python or Matlab.
 - [XingangPan/DragGAN](https://github.com/XingangPan/DragGAN) – Official Code for DragGAN (SIGGRAPH 2023)
 - [YingfanWang/PaCMAP](https://github.com/YingfanWang/PaCMAP) – PaCMAP: Large-scale Dimension Reduction Technique Preserving Both Global and Local Structure
@@ -1413,6 +1412,7 @@
 - [pgmpy/pgmpy](https://github.com/pgmpy/pgmpy) – Python Toolkit for Causal and Probabilistic Reasoning
 - [piccolomo/plotext](https://github.com/piccolomo/plotext) – plotting on terminal
 - [pioarduino/platform-espressif32](https://github.com/pioarduino/platform-espressif32) – Espressif 32: pioarduino community platform compatible with PlatformIO
+- [pkukcl/codeshell](https://github.com/pkukcl/codeshell) – A series of code large language models developed by PKU-KCL
 - [plasma-umass/bigO](https://github.com/plasma-umass/bigO) – Measures empirical computational complexity (in both time and space) of functions
 - [posit-dev/great-docs](https://github.com/posit-dev/great-docs) – Create a beautiful and comprehensive Python project website with Great Docs
 - [posit-dev/great-tables](https://github.com/posit-dev/great-tables) – Make awesome display tables using Python
