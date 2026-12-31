@@ -95,7 +95,6 @@
 - [ZinggJM/GxEPD2](https://github.com/ZinggJM/GxEPD2) – Arduino Display Library for SPI E-Paper Displays
 - [adrienverge/openfortivpn](https://github.com/adrienverge/openfortivpn) – Client for PPP+TLS VPN tunnel services
 - [agillis/esphome-modular-lvgl-buttons](https://github.com/agillis/esphome-modular-lvgl-buttons) – A modular LVGL button platform for ESPHome
-- [ahrm/sioyek](https://github.com/ahrm/sioyek) – Sioyek is a PDF viewer with a focus on textbooks and research papers
 - [amoxu/Baofeng-UV-5RM-5RH-RE](https://github.com/amoxu/Baofeng-UV-5RM-5RH-RE) – Reverse Engineering of Baofeng UV-5RM/UV-5RH
 - [antimatter15/alpaca.cpp](https://github.com/antimatter15/alpaca.cpp) – Locally run an Instruction-Tuned Chat-Style LLM 
 - [asivery/rm-xovi-extensions](https://github.com/asivery/rm-xovi-extensions) – A monorepo of extensions for the rM tablets, which utilize the XOVI framework
@@ -233,6 +232,7 @@
 - [ZXShady/enchantum](https://github.com/ZXShady/enchantum) – Faster enum reflection for C++17 since I don't want to wait for C++26 reflection.
 - [ZeFish/M5PaperWeather](https://github.com/ZeFish/M5PaperWeather) – M5Paper project with weather information from openweathermap
 - [aenertia/m5stickCLED](https://github.com/aenertia/m5stickCLED) – A fork of wled for the m5stickC with basic Graphics output
+- [ahrm/sioyek](https://github.com/ahrm/sioyek) – Sioyek is a PDF viewer with a focus on textbooks and research papers
 - [alanswx/ESPAsyncWiFiManager](https://github.com/alanswx/ESPAsyncWiFiManager) – Port WiFiManager to ESP Async Server
 - [anthropics/claude-desktop-buddy](https://github.com/anthropics/claude-desktop-buddy) – Reference and an example for the Bluetooth API for makers in Claude Cowork & Claude Code Desktop
 - [arkhipenko/TaskScheduler](https://github.com/arkhipenko/TaskScheduler) – Cooperative multitasking for Arduino, ESPx, STM32, nRF and other microcontrollers
@@ -1529,7 +1529,7 @@
 - [voicepaw/so-vits-svc-fork](https://github.com/voicepaw/so-vits-svc-fork) – so-vits-svc fork with realtime support, improved interface and more features.
 - [wangyanckxx/Single-Underwater-Image-Enhancement-and-Color-Restoration](https://github.com/wangyanckxx/Single-Underwater-Image-Enhancement-and-Color-Restoration) – Single Underwater Image Enhancement and Color Restoration, which is Python implementation for a comprehensive review paper "An Experimental-based Review of Image Enhancement and Image Restoration Methods for Underwater Imaging"
 - [widgetti/wanderlust](https://github.com/widgetti/wanderlust) – Wanderlust OpenAI example using Solara
-- [wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) – Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Python library, CLI, and agent skill for SynthID, C2PA, and other AI marks. By Victor Kuznetsov.
+- [wiltodelta/remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) – Remove visible and invisible AI watermarks from images, video, audio, text, and SVG, and strip AI provenance metadata. CLI, Python library, MCP server, and agent skill for SynthID, C2PA, and more. By Victor Kuznetsov.
 - [xZetsubou/hass-localtuya](https://github.com/xZetsubou/hass-localtuya) – 🔹 A Home Assistant integration to handle Tuya devices locally "fork from localtuya"
 - [xiaowu0162/LongMemEval-V2](https://github.com/xiaowu0162/LongMemEval-V2) – Official repository for LongMemEval-V2
 - [xuyuzhuang11/OneBit](https://github.com/xuyuzhuang11/OneBit) – The homepage of OneBit model quantization framework.
