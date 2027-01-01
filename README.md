@@ -27,7 +27,6 @@
 - [Jupyter Notebook](#jupyter-notebook)
 - [Kotlin](#kotlin)
 - [LLVM](#llvm)
-- [Linker Script](#linker-script)
 - [Lua](#lua)
 - [MDX](#mdx)
 - [Makefile](#makefile)
@@ -107,6 +106,7 @@
 - [bmorcelli/IceNav-v3](https://github.com/bmorcelli/IceNav-v3) – 🛰️ ESP32 Based GPS Navigator with OSM offline maps.  Multi GNSS
 - [brianGit78/M5-StickT-WIFI](https://github.com/brianGit78/M5-StickT-WIFI) – Fork that adds Wifi and MJPEG streaming of thermal cam images
 - [cepa/aegir-gps-tracker](https://github.com/cepa/aegir-gps-tracker) – Aegir GPS/LTE/Iridium Tracker
+- [chvvkumar/ESP32-NINA-GPS](https://github.com/chvvkumar/ESP32-NINA-GPS) – ESP32 based GPS location source for NINA astro
 - [clopez/dellfan](https://github.com/clopez/dellfan) – User space utility to control the fan speed on Dell Laptops
 - [d4rkmen/M5Apps](https://github.com/d4rkmen/M5Apps) – Multi-app installer for M5 CardPuter v1.0, v1.1 and ADV with a set of built-in tools
 - [d4rkmen/M5Gemini](https://github.com/d4rkmen/M5Gemini) – Conversational AI assistant for the ESP32-S3 powered M5 Cardputer mini PC
@@ -245,7 +245,6 @@
 - [bmorcelli/Launcher](https://github.com/bmorcelli/Launcher) – Firmware Launcher for ESP32 boards like: M5Stack, Lilygo, Marauder and CYD devices.
 - [bmorcelli/Tactility](https://github.com/bmorcelli/Tactility) – An operating system for ESP32 devices.
 - [chrisjoyce911/esp32FOTA](https://github.com/chrisjoyce911/esp32FOTA) – Experiments in firmware OTA updates for ESP32 dev boards
-- [chvvkumar/ESP32-NINA-GPS](https://github.com/chvvkumar/ESP32-NINA-GPS) – ESP32 based GPS location source for NINA astro
 - [comeraperuibe944/StickController](https://github.com/comeraperuibe944/StickController) – Turns your M5stickCPlus2 into a xbox controller. Also, possibility to connect phone/pc via virtual controller on an AP.
 - [csmith-project/csmith](https://github.com/csmith-project/csmith) – Csmith, a random generator of C programs
 - [davwys/esp32-mavlink-sim](https://github.com/davwys/esp32-mavlink-sim) – Simulate MAVLink commands for use with groundstation apps on an ESP32
@@ -687,12 +686,6 @@
 
 - [espressif/llvm-project](https://github.com/espressif/llvm-project) – Fork of LLVM with Xtensa specific patches. To be upstreamed.
 
-<div id="linker-script"></div>
-
-## Linker Script
-
-- [melastmohican/rust-rpico2-embassy-examples](https://github.com/melastmohican/rust-rpico2-embassy-examples) – rust-rpico2-embassy-examples Rust Embassy examples for Raspberry Pi Pico 2
-
 <div id="lua"></div>
 
 ## Lua
@@ -1027,7 +1020,7 @@
 - [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) – AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
 - [SkyworkAI/SkyReels-V2](https://github.com/SkyworkAI/SkyReels-V2) – SkyReels-V2: Infinite-length Film Generative model
 - [SociallyIneptWeeb/AICoverGen](https://github.com/SociallyIneptWeeb/AICoverGen) – A WebUI to create song covers with any RVC v2 trained AI voice from YouTube videos or audio files.
-- [SomeOddCodeGuy/WilmerAI](https://github.com/SomeOddCodeGuy/WilmerAI) – WilmerAI is one of the oldest LLM semantic routers. It uses multi-layer prompt routing and complex workflows to allow you to not only create practical chatbots, but to extend any kind of application that connects to an LLM via REST API. Wilmer sits between your app and your many LLM APIs, so that you can manipulate prompts as needed.
+- [SomeOddCodeGuy/WilmerAI](https://github.com/SomeOddCodeGuy/WilmerAI) – WilmerAI is one of the oldest open source LLM semantic routers designed to route prompts based on the entire conversation. Wilmer sits between your app and your LLM REST APIs, allowing you to use multi-layer routing and user-defined workflows to manipulate prompts and orchestrate multiple models.
 - [Stewori/pytypes](https://github.com/Stewori/pytypes) – Typing-toolbox for Python 3 _and_ 2.7 w.r.t. PEP 484.
 - [TNTwise/REAL-Video-Enhancer](https://github.com/TNTwise/REAL-Video-Enhancer) – Interpolate, Upscale, Decompress, and Denoise videos easily on Linux/Windows/MacOS.
 - [Tanuki/tanuki.py](https://github.com/Tanuki/tanuki.py) – Prompt engineering for developers
@@ -1628,6 +1621,7 @@
 - [lldap/lldap](https://github.com/lldap/lldap) – Light LDAP implementation
 - [lsd-rs/lsd](https://github.com/lsd-rs/lsd) – The next gen ls command
 - [marcelroed/gigatoken](https://github.com/marcelroed/gigatoken) – Language model tokenization at GB/s
+- [melastmohican/rust-rpico2-embassy-examples](https://github.com/melastmohican/rust-rpico2-embassy-examples) – rust-rpico2-embassy-examples Rust Embassy examples for Raspberry Pi Pico 2
 - [ml-rust/splintr](https://github.com/ml-rust/splintr) – A high-performance tokenizer (BPE, WordPiece, SentencePiece) built with Rust with Python bindings, focused on speed, safety, and resource optimization.
 - [nachoparker/dutree](https://github.com/nachoparker/dutree) – a tool to analyze file system usage written in Rust
 - [openai/codex](https://github.com/openai/codex) – Coding agent that runs in your terminal
@@ -1660,7 +1654,7 @@
 - [vellum-dev/vellum-cli](https://github.com/vellum-dev/vellum-cli) – Wrapper and boostrap for Vellum reMarkable package manager.
 - [w-okada/voice-changer](https://github.com/w-okada/voice-changer) – リアルタイムボイスチェンジャー Realtime Voice Changer
 - [xberg-io/liter-llm](https://github.com/xberg-io/liter-llm) – One API for every LLM: 380+ providers through one client, with a Rust core and native bindings for every major language.
-- [xberg-io/tree-sitter-language-pack](https://github.com/xberg-io/tree-sitter-language-pack) – Parse and understand source code in 460+ languages from every major language, with one dependency and no grammars to compile.
+- [xberg-io/tree-sitter-language-pack](https://github.com/xberg-io/tree-sitter-language-pack) – Parse and understand source code in 587 languages from every major language, with one dependency and no grammars to compile.
 - [xberg-io/xberg](https://github.com/xberg-io/xberg) – The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and code intelligence.
 - [zdk/lowfat](https://github.com/zdk/lowfat) – lowfat - slim your command output. strips noise, saves tokens.
 - [zellij-org/zellij](https://github.com/zellij-org/zellij) – A terminal workspace with batteries included
